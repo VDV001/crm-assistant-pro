@@ -1,0 +1,53 @@
+export const en = {
+  nav: {
+    filtering: "Filtering",
+    prompts: "Prompts",
+    callAnalysis: "Call Analysis",
+  },
+  filtering: {
+    title: "Lead Filtering",
+    analyze: "Analyze",
+    analyzeAll: "Analyze All",
+    name: "Name",
+    source: "Source",
+    request: "Request",
+    status: "Status",
+    score: "Score",
+    actions: "Actions",
+    statuses: {
+      new: "New",
+      analyzing: "Analyzing...",
+      spam: "Spam",
+      low_potential: "Low Potential",
+      repeat: "Repeat",
+      high_priority: "High Priority",
+    },
+  },
+  prompts: {
+    title: "Manager Prompts",
+    selectLead: "Select a lead",
+    recommendations: "Call Recommendations",
+    copyGreeting: "Copy Greeting",
+    copied: "Copied!",
+    checklist: "Checklist",
+    categories: {
+      equipment: "Equipment",
+      service: "Service",
+      consultation: "Consultation",
+    },
+  },
+  calls: {
+    title: "Call Analysis",
+    transcription: "Call Transcription",
+    runAudit: "Run AI Audit",
+    score: "Score",
+    missed: "What Was Missed",
+    praise: "Praise",
+    manager: "Manager",
+    client: "Client",
+  },
+  common: {
+    loading: "Loading...",
+    appName: "CRM Assistant Pro",
+  },
+}

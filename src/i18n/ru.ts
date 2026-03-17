@@ -1,0 +1,53 @@
+export const ru = {
+  nav: {
+    filtering: "Фильтрация",
+    prompts: "Подсказки",
+    callAnalysis: "Анализ звонков",
+  },
+  filtering: {
+    title: "Фильтрация лидов",
+    analyze: "Анализ",
+    analyzeAll: "Анализировать все",
+    name: "Имя",
+    source: "Источник",
+    request: "Запрос",
+    status: "Статус",
+    score: "Балл",
+    actions: "Действия",
+    statuses: {
+      new: "Новый",
+      analyzing: "Анализ...",
+      spam: "Спам",
+      low_potential: "Низкий потенциал",
+      repeat: "Повтор",
+      high_priority: "Высокий приоритет",
+    },
+  },
+  prompts: {
+    title: "Подсказки менеджеру",
+    selectLead: "Выберите лида",
+    recommendations: "Рекомендации по звонку",
+    copyGreeting: "Копировать приветствие",
+    copied: "Скопировано!",
+    checklist: "Чек-лист",
+    categories: {
+      equipment: "Оборудование",
+      service: "Сервис",
+      consultation: "Консультация",
+    },
+  },
+  calls: {
+    title: "Анализ звонков",
+    transcription: "Транскрибация звонка",
+    runAudit: "Запустить AI Аудит",
+    score: "Оценка",
+    missed: "Что упущено",
+    praise: "Похвала",
+    manager: "Менеджер",
+    client: "Клиент",
+  },
+  common: {
+    loading: "Загрузка...",
+    appName: "CRM Assistant Pro",
+  },
+}
