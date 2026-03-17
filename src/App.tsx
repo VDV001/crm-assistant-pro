@@ -1,9 +1,30 @@
-function App() {
+import { createBrowserRouter, RouterProvider } from "react-router"
+import { ThemeProvider } from "@/contexts/ThemeContext"
+import { LanguageProvider } from "@/contexts/LanguageContext"
+import { Layout } from "@/components/Layout"
+import { LeadFiltering } from "@/pages/LeadFiltering"
+import { ManagerPrompts } from "@/pages/ManagerPrompts"
+import { CallAnalysis } from "@/pages/CallAnalysis"
+
+const router = createBrowserRouter([
+  {
+    path: "/",
+    Component: Layout,
+    children: [
+      { index: true, Component: LeadFiltering },
+      { path: "filtering", Component: LeadFiltering },
+      { path: "prompts", Component: ManagerPrompts },
+      { path: "calls", Component: CallAnalysis },
+    ],
+  },
+])
+
+export default function App() {
   return (
-    <div className="min-h-screen flex items-center justify-center">
-      <h1 className="text-2xl font-semibold text-foreground">CRM Assistant Pro</h1>
-    </div>
+    <ThemeProvider defaultTheme="dark">
+      <LanguageProvider>
+        <RouterProvider router={router} />
+      </LanguageProvider>
+    </ThemeProvider>
   )
 }
-
-export default App
